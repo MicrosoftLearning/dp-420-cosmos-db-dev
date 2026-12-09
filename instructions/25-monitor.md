@@ -2,6 +2,12 @@
 lab:
     title: 'Use Azure Monitor to analyze an Azure Cosmos DB for NoSQL account'
     module: 'Module 11 - Monitor and troubleshoot an Azure Cosmos DB for NoSQL solution'
+    description: 'Use Azure Monitor to analyze an Azure Cosmos DB for NoSQL account.'
+    duration: 30
+    level: 300
+    islab: true
+    status: 'released' # in-development or released
+    targetDate: '2026-10-15' # Set to the future date when you expect an in-development lab to be released
 ---
 
 # Use Azure Monitor to analyze an Azure Cosmos DB for NoSQL account
