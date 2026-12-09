@@ -2,6 +2,12 @@
 lab:
     title: 'Create a stored procedure with the Azure portal'
     module: 'Module 13 - Create server-side programming constructs in Azure Cosmos DB for NoSQL'
+    description: Create a stored procedure with the Azure portal.
+    duration: 30
+    level: 300
+    islab: true
+    status: 'released' # in-development or released
+    targetDate: '2026-10-15' # Set to the future date when you expect an in-development lab to be released
 ---
 
 # Create a stored procedure with the Azure portal
