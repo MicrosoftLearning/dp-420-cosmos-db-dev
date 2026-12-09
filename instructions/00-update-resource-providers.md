@@ -2,6 +2,12 @@
 lab:
     title: 'Enable resource providers'
     module: 'Setup'
+    description: 'Enable resource providers.'
+    duration: 20
+    level: 100
+    islab: true
+    status: 'released' # in-development or released
+    targetDate: '2026-10-15' # Set to the future date when you expect an in-development lab to be released
 ---
 
 # Enable Azure resource providers
