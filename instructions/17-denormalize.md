@@ -2,6 +2,12 @@
 lab:
     title: 'Cost of denormalizing data and aggregates and using the change feed for referential integrity'
     module: 'Module 8 - Implement a data modeling and partitioning strategy for Azure Cosmos DB for NoSQL'
+    description: 'Cost of denormalizing data and aggregates and using the change feed for referential integrity.'
+    duration: 30
+    level: 300
+    islab: true
+    status: 'released' # in-development or released
+    targetDate: '2026-10-15' # Set to the future date when you expect an in-development lab to be released
 ---
 
 # Cost of denormalizing data and aggregates and using the change feed for referential integrity
