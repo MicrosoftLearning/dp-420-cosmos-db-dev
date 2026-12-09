@@ -2,6 +2,12 @@
 lab:
     title: 'Configure consistency models in the portal and the Azure Cosmos DB for NoSQL SDK'
     module: 'Module 9 - Design and implement a replication strategy for Azure Cosmos DB for NoSQL'
+    description: 'Configure consistency models in the portal and the Azure Cosmos DB for NoSQL SDK.'
+    duration: 30
+    level: 300
+    islab: true
+    status: 'released' # in-development or released
+    targetDate: '2026-10-15' # Set to the future date when you expect an in-development lab to be released
 ---
 
 # Configure consistency models in the portal and the Azure Cosmos DB for NoSQL SDK
