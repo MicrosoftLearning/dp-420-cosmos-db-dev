@@ -2,6 +2,12 @@
 lab:
     title: 'Optimize an Azure Cosmos DB for NoSQL container''s index policy for a specific query'
     module: 'Module 10 - Optimize query and operation performance in Azure Cosmos DB for NoSQL'
+    description: 'Optimize an Azure Cosmos DB for NoSQL container''s index policy for a specific query.'
+    duration: 30
+    level: 300
+    islab: true
+    status: 'released' # in-development or released
+    targetDate: '2026-10-15' # Set to the future date when you expect an in-development lab to be released
 ---
 
 # Optimize an Azure Cosmos DB for NoSQL container's indexing policy for a query
